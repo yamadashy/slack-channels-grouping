@@ -44,8 +44,8 @@
   },
   "devDependencies": {
     "vitepress": "^1.6.4",
-    "@babel/cli": "^8.1.5",
-    "@babel/core": "^8.1.5",
+    "@babel/cli": "^8.1.7",
+    "@babel/core": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
     "@biomejs/biome": "^1.9.4",
